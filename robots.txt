@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pranav-kumar-jaiswal.github.io/sitemap.xml
